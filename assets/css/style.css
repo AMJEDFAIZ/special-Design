@@ -1,0 +1,345 @@
+:root{
+    --main-color: ;
+}
+
+
+@font-face {
+    font-family: "alqabs-bold";
+    src: url(/assets/fonts/ArbFONTS-19304-alqabas-bold.ttf);
+    font-family: "alqabs-light";
+    src: url(/assets/fonts/ArbFONTS-19306-alqabas-light.ttf);
+}
+
+.container{
+    
+    width: 1170px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin: auto;
+}
+
+body{
+    font-family: "alqabs-light", sans-serif;
+   
+}
+
+
+ /* start settings box  */
+.settings-box{
+    position: fixed;
+    left: -200px;
+    top: 0;
+    background-color: #fff;
+    width: 200px;
+    z-index: 1000;
+    min-height: 100vh;
+    transition: .3s ease-in-out;
+}
+.settings-box.open{
+    left: 0;
+}
+.settings-box .toggel-settings{
+position: absolute;
+    right: -30px;
+    top: 100px;
+    opacity: .7;
+    background-color: #fff;
+    text-align: center;
+    border-radius:0 4px 4px 0;
+    box-shadow: 0 0 10px rgba(0,0,0,.3);
+    cursor: pointer;
+}
+.settings-box .toggel-settings  .setting{
+    padding: 8px 0;
+    width: 30px;   
+}
+
+.settings-box .option-box{
+    padding: 7px;
+    text-align: center;
+    background-color: #eee;
+    margin: 7px;
+    border-radius: 4px;
+}
+.settings-box .option-box h4{
+    margin: 0;
+    color: #666;
+    text-align: center;
+    margin: 15px;
+    font-size: 16px;
+}
+.settings-box .option-box .colors-list{
+    list-style: none;
+    padding: 0;
+    text-align: center;
+    margin: 7px 0 ;
+}
+.settings-box .option-box .colors-list li{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+    opacity: .5;
+    background-color: #333;
+    display: inline-block;
+}
+.settings-box .option-box .colors-list li.active,
+.settings-box .option-box .colors-list li:hover{
+    opacity: 1;
+    border: 3px solid #fff;
+}
+
+.settings-box .option-box .colors-list li:first-child{
+    background-color: #ff9800;
+}
+.settings-box .option-box .colors-list li:nth-child(2){
+    background-color: #2196f3;
+}
+.settings-box .option-box .colors-list li:nth-child(3){
+    background-color: #4caf50;
+}
+.settings-box .option-box .colors-list li:nth-child(4){
+    background-color: #e91e63;
+}
+.settings-box .option-box .colors-list li:nth-child(5){
+    background-color: #9c27b0;
+}   
+
+.settings-box .random-backgrounds .yes,
+.settings-box .random-backgrounds .no{
+    width: 50px;
+    background-color: #009688;
+    color: #fff;
+    margin-top: 10px;
+    display: inline-block;
+    padding: 2px 10px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    opacity: .5;
+    
+}
+
+.settings-box .random-backgrounds span.active{
+    opacity: 1;
+}
+
+/* .settings-box .random-backgrounds .yes{
+    
+}
+.settings-box .random-backgrounds .no{
+    
+} */
+/* .settings-box .option-box .yes.active,
+.settings-box .option-box .no.active{
+    opacity: 1;
+    background-color: var(--main-color);
+} */
+
+
+ /* end settings box  */
+
+
+
+
+
+
+
+
+/* start landing-page */
+.landing-page{
+    min-height: 100vh;
+    background-image: url(../img/bg1.jpeg);
+    background-size: cover;
+    position: relative;
+}
+.landing-page .overlay{
+    position: absolute;
+    background-color: rgba(0, 0, 0,.8);
+    width: 100%;
+    height: 100%;
+    top: 0; 
+    left: 0;
+    z-index: 1;
+    opacity: 0.6;
+}
+.header-area{
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    display: flex;
+    padding: 10px;
+    font-size: 20px;
+}
+.header-area .logo{
+    width: 300px;
+    padding: 15px;
+    font-weight:bolder;
+}
+.header-area .links{
+    list-style: none;
+    width: 100%;
+    text-align: right;
+    padding-left: 0;
+    padding-right: 20px;
+    direction: rtl;
+}
+.header-area .links li{
+    
+    display: inline-block; /*  لجعل العناصر جوار بعض  */
+    margin-left: 10px;
+}
+.header-area .links li a{
+    text-decoration: none;
+    color: #fff;
+    padding: 8px 15px;
+    transition: all .3s ease-in-out;
+}
+.header-area .links li a:hover,
+.header-area .links li a.active{
+    color: var(--main-color);
+    border-radius: 4px;
+    
+}
+
+.introduction-text{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    color: #fff;
+    text-align: center;
+    width: 100%;
+}
+.introduction-text h1{
+    font-size: 50px;
+    margin: 0 0 20px;
+    padding: 0;
+}
+.introduction-text h1 span{
+    color: var(--main-color);
+}
+.introduction-text p{
+    font-size: 20px;
+    line-height: 2;
+    margin: 0 ;
+}
+
+/* end landing-page */
+
+
+
+
+/* start about us  */
+.about-us{
+    margin: 20px;
+   
+
+    direction: rtl;
+padding-top: 50px;
+padding-bottom: 50px;
+display: flex;
+}
+.about-us .info-box{
+    flex: 1;
+    padding: 30px;
+   
+}
+.about-us .info-box h2{
+font-weight: bold;
+font-size: 40px;
+color: var(--main-color);
+margin: 0 0 10px;
+margin-bottom: 20px;
+font-family: "alqabs-bold", sans-serif;
+}
+.about-us .info-box p{
+    text-align: center;
+line-height: 2;
+width: 100%;
+font-size: 17px;
+color: #767676;
+margin: 0 ;
+font-family: "alqabs-bold", sans-serif;
+
+}
+.about-us .image-box{
+flex: 1;
+text-align: center;
+}
+.about-us .image-box img{
+width: 80%;
+}
+/* end about us */
+
+
+/* start skills */
+.skills{
+     direction: rtl;
+ padding-top: 50px;
+padding-bottom: 50px;
+background-color: #eee;
+ 
+}
+
+.skills h2{
+
+font-weight: bold;
+font-size: 30px;
+color: var(--main-color);
+margin: 0 0 50px;
+text-align: center;
+font-family: "alqabs-bold", sans-serif;
+    /* text-align: center;
+    color: var(--main-color);
+    font-size: 30px;
+    margin: 0 0 40px;
+    font-family: "alqabs-bold", sans-serif; */
+}
+
+.skills .skill-box{
+    background-color: #fff;
+    display: flex;
+    padding: 15px;
+    margin-bottom: 15px;
+ 
+}
+
+.skills .skill-box .skill-name{
+font-weight: bold;
+width: 140px;
+text-align: center;
+line-height: 30px;
+  /*   flex: 1;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #666;
+    border-right: 2px solid #eee;
+    text-align: center;
+    font-family: "alqabs-bold", sans-serif; */
+
+}
+
+.skills .skill-box .skill-progress{
+   height: 30px;
+   width:calc(100% - 110px);
+   background-color: #f6f6f6;
+   border-radius: 5px;
+   position: relative;
+   overflow: hidden;
+
+}
+.skills .skill-box .skill-progress span{
+ position: absolute;
+ right: 0;
+ top: 0;
+ width: 0;
+ height: 100%;
+ background-color: var(--main-color);
+ transition: all .3s;
+}
+
+/* end skills */
